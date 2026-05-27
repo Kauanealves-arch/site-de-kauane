@@ -1,0 +1,250 @@
+
+
+.collapse navbar-collapse{
+    width: 100%;
+    height:20vh;
+    background-color: blue;
+}
+ .navbar-custom {
+ .material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+      background: linear-gradient(90deg, #ff69b4,#ff0084);
+      padding: 15px; 
+    }
+    .navbar-custom .nav-link,
+    .navbar-custom .navbar-brand {
+      color: rgb(255, 255, 255);
+      font-weight: bold;
+    }
+
+    .navbar-custom .nav-link:hover {
+      color: #1a6bb8;
+    }
+ .minhafoto {
+      width: 420px;
+      border:5px solid #000000;
+      box-shadow: rgb(209, 255, 255);
+      height: 420px;
+      border-radius: 80%;
+      object-fit: cover;
+      position: absolute;
+      top: 140px;
+      right: 1450px;
+      border-radius: 50%;
+      border: 5px solid pink;
+      box-shadow:
+      0 0 10px pink,
+      0 0 20px rgb(255, 255, 255),
+      0 0 40px rgb(255, 11, 145);
+   
+    }
+ .py {
+      width: 200px;
+      height: 200px;
+      border-radius: 80%;
+      object-fit: cover;
+    }
+ .robotica {
+      width: 200px;
+      height: 200px;
+      border-radius: 80%;
+      object-fit: cover;
+    }
+.i4{
+    position: absolute;
+    top: 600px;
+    right: 560px;
+    border:20px solid #ffc3f2e8;
+    border-radius: 5%;
+
+}
+
+.i1{
+    position: absolute;
+    top: 600px;
+    right: 1160px;
+    border:20px solid #ffc3f2e8;
+    border-radius: 5%;
+}
+
+.i2{
+    align-items: center;
+    margin-top: 130px;
+    border:20px solid #ffc3f2e8;
+    border-radius: 5%;
+}
+.t{
+  text-align: center;
+  margin-top: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.th{
+  background:white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0,1);
+  text-align: justify;
+  width:70%;
+  margin-left: 450px;
+  margin-top: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  border: 2px solid #ffc0cb
+}
+.tm{
+    position: absolute;
+    top: 510px;
+    right: 850px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   
+}
+.principal{
+  width: 420px;
+  border:5px solid #000000;
+  box-shadow: rgb(209, 255, 255);
+  height: 420px;
+  border-radius: 80%;
+  object-fit: cover;
+  position: absolute;
+  top: 140px;
+  margin-right: 200px;
+  border: 5px solid pink;
+  box-shadow:
+  0 0 10px pink,
+  0 0 20px rgb(255, 255, 255),
+  0 0 40px rgb(255, 11, 145);
+   
+}
+.m{
+  font-family: "Mea Culpa", cursive;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 100px;
+}
+.ia {
+  width: 200px;
+  height: 200px;
+  border-radius: 80%;
+  object-fit: cover;
+}      
+  
+.descricao{
+  background:white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0,1);
+  text-align: justify;
+  width:70%;
+  margin-left: 500px;
+  margin-top: 70px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.js{
+  width: 200px;
+  height: 200px;
+  border-radius: 80%;
+  object-fit: cover;
+}
+.galeriatec{
+  display: flex;
+  gap:200px;
+  justify-content:flex-start;
+  align-items: flex-start;
+}
+.galeria{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 100px;
+}  
+.galeria img{
+  border-radius: 15px;
+  transition: 0.5s;
+  border: 3px solid rgb(255, 142, 212);
+}  
+.galeria img:hover{
+  transform: scale(2.1);
+  box-shadow: 0 0 20px rgb(255, 103, 154);
+  border: 3px solid rgb(255, 142, 212);
+}
+.tec{
+  text-align: center;
+  color: #ff0084;
+  text-align: center;
+  font-size: 100px;
+  margin-top: 40px;
+  margin-bottom: 70px;
+  font-family: "Rouge Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.titulos{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:150px
+}
+.rodape{
+  width: 100%;
+  background: linear-gradient(to right,#ff0080,#ff4fc4,#fff27a);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  margin-top: 450px;
+}
+.galeriatec{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 80px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.foto{
+  width: 220px;
+  text-align: center;
+}
+.foto img{
+  border: 20px;
+  box-shadow: 0 0 20px rgb(255, 103, 154);
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+.foto img:hover{
+  transform: scale(2.1);
+}
+.foto h4{
+  margin-top: 15px;
+  font-size: 25px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color:#000000
+}
+.foto p{
+  font-size: 16px;
+  color: #ff69b4;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.t{
+  font-family: "Mea Culpa", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.tecnologia{
+  width: 100%;
+  padding: 50px 0;
+}
